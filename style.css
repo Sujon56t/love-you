@@ -1,0 +1,75 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: rgb(3, 57, 70);
+  min-height: 100vh;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* COVER PAGE */
+.cover {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.cover h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 64px;
+  color: rgb(44, 126, 193);
+  margin-bottom: 10px;
+}
+
+.cover p {
+  font-family: 'Dancing Script', cursive;
+  font-size: 22px;
+  margin-bottom: 30px;
+}
+
+.cover button {
+  padding: 14px 40px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  background: #ff4d4d;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cover button:hover {
+  background: #ff6b81;
+  transform: scale(1.05);
+}
+
+/* MAIN LOVE PAGE */
+.hidden {
+  display: none;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+  gap: 10px;
+}
+
+.love {
+  white-space: nowrap;
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+  100% { transform: translateY(0); }
+}
